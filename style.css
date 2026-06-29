@@ -1,6 +1,8 @@
 body {
     background-color: #e0e0e0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
 }
 h1{
     color: #3f3f3f;
@@ -15,4 +17,11 @@ p{
 li{
     color: #3f3f3f;
     line-height: 150%;
+}
+div{
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 500px;
+    width: 100%;
 }
